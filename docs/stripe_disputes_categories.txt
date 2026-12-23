@@ -1,0 +1,724 @@
+Title: Stripe Dispute Reason Code Categories
+Source URL: https://docs.stripe.com/disputes/categories
+Fetched Date: 2026-12-23
+---
+
+# Dispute reason code categories
+
+## Provide evidence for network reason codes to support your dispute response.
+
+Payment methods, such as cards, digital wallets and buy now, pay later, use codes to identify specific dispute reasons. Because these reasons often overlap across payment networks, Stripe groups the codes into categories based on the type of claim and the evidence required to challenge it. You can manage disputes through the Dashboard or API.
+
+## Reason code categories
+
+The following tables map each payment method’s dispute reason codes to Stripe categories. For card disputes, the network reason code is available on the Dispute object. For more information about Visa, Mastercard and American Express, see Dispute reason codes.
+
+### Visa
+
+|
+
+|
+
+Credit not processed |
+
+- 13.6 Credit not processed
+
+- 13.7 Cancelled merchandise or services
+
+Duplicate |
+
+- 12.6.1 Duplicate processing
+
+- 12.6.2 Paid by other means
+
+Fraudulent |
+
+- 33 Fraud analysis request
+
+- 10.1 Europay, Mastercard and Visa (EMV) liability shift counterfeit fraud
+
+- 10.2 EMV liability shift non-counterfeit fraud
+
+- 10.3 Other fraud - card present environment
+
+- 10.4 Other fraud - card absent environment
+
+- 10.5 Visa Fraud Monitoring Programme
+
+General |
+
+- 28 Request for copy bearing signature
+
+- 30 Cardholder request due to dispute
+
+- 34 Legal process request
+
+- 11.1 Card recovery bulletin
+
+- 11.2 Declined authorisation
+
+- 11.3 No authorisation
+
+- 12.1 Late presentment
+
+- 12.2 Incorrect transaction code
+
+- 12.3 Incorrect currency
+
+- 12.4 Incorrect account number
+
+- 12.5 Incorrect amount
+
+- 12.7 Invalid data
+
+- 13.8 Original credit transaction not accepted
+
+Product not received |
+
+- 13.1 Merchandise or services not received
+
+- 13.9 Non-receipt of cash or load transaction value
+
+Product unacceptable |
+
+- 13.3 Not as described or defective merchandise or services
+
+- 13.4 Counterfeit merchandise
+
+- 13.5 Misrepresentation
+
+Subscription canceled |
+
+- 13.2 Cancelled recurring
+
+Non-compliant |
+
+- C028 Refinancing of an existing debit
+
+- C030 Delayed or amended charges
+
+- C031 Sold paper
+
+- C034 Merchant processed credit without a previous debit
+
+- C035 Merchant must process a reversal if sale processed in error
+
+- C036 Electronic commerce transaction
+
+- C038 Travel and entertainment (T&E) advance deposit service
+
+- C045 Dispute reduction service returned
+
+- C048 Split transaction
+
+- C050 Other, see attached documentation
+
+- C071 Prohibitions
+
+- C081 Limits of fee collection
+
+- C0135 Improperly assessed surcharge
+
+Unrecognized | None
+
+### Mastercard
+
+|
+
+|
+
+Credit not processed |
+
+- 4860 Credit not processed
+
+- 4860 Timeshares
+
+- 4860 Credit posted as a purchase
+
+Duplicate |
+
+- 4834 Transaction amount differs
+
+- 4834 Cardholder debited more than once for the same goods or services
+
+- 4834 Automated teller machine (ATM) disputes
+
+- 4834 Charges for loss, theft or damages
+
+- 4834 Late presentment
+
+- 4834 POI currency conversion (Dynamic Currency Conversion)
+
+- 4834 Merchant credit correcting error resulting in cardholder currency exchange loss
+
+- 4834 Improper merchant surcharge (Intra-European and Inter-European transactions only)
+
+- 4834 Unreasonable amount (Intra-European Economic Area (EEA) transactions only)
+
+Fraudulent |
+
+- 6341 Fraud investigation
+
+- 4837 No cardholder authorisation
+
+- 4849 Questionable merchant activity
+
+- 4870 Chip liability shift
+
+- 4871 Chip liability shift – Lost/Stolen/Never Received Issue (NRI) Fraud
+
+General |
+
+- 6305 Cardholder doesn’t agree with amount billed
+
+- 6322 Request transaction certificate for a chip transaction
+
+- 6323 Cardholder needs information for personal records
+
+- 6342 Potential chargeback or compliance documentation is required
+
+- 6343 inventory information approval system (IIAS) audit (for healthcare transactions only)
+
+- 6390 Identifies a syntax error return
+
+- 4808 General chargeback and general arbitration chargeback
+
+- 4807 Deprecated
+
+- 4812 Account number not on file
+
+- 4859 Addendum, no-show or automated teller machine (ATM) dispute
+
+- 4859 German domestic rule – card acceptor unwilling or unable to render services
+
+- 4859 Addendum dispute
+
+- 4859 No-show hotel charge
+
+- 4831 Transaction amount differs
+
+- 4831 Cardholder debited more than once for the same goods or services
+
+- 4831 Merchant credit correcting error resulting in cardholder currency exchange loss
+
+- 4842 DEPRECATED: Late presentment
+
+- 4846 DEPRECATED: POI currency conversion (Dynamic Currency Conversion)
+
+- 4901 Required documentation not received to support second presentment
+
+- 4902 Documentation received was illegible
+
+- 4903 Scanning error – unrelated documents or partial scan
+
+- 4905 Acquirer Reference Data (ARD) doesn’t match or is invalid
+
+- 4908 Invalid Acquirer Reference Data – documentation received
+
+- 4999 Domestic chargeback dispute (Europe region only)
+
+- 4968 bad code – needs investigation
+
+- 4840 bad code – needs investigation
+
+Product not received |
+
+- 4855 Transaction didn’t complete
+
+Product unacceptable |
+
+- 4853 General defective/not as described
+
+- 4853 Goods or services were either not as described or defective
+
+- 4853 Goods or services not provided
+
+- 4853 Failed travel merchant (Intra-EEA and domestic European transactions only)
+
+- 4853 Digital goods purchase of 25 GBP or less
+
+- 4853 Credit not processed
+
+- 4853 Counterfeit goods
+
+- 4853 Cardholder dispute of a recurring transaction
+
+- 4853 Issuer dispute of a recurring transaction
+
+- 4853 Addendum dispute
+
+- 4853 No-show hotel charge
+
+- 4853 Transaction didn’t complete
+
+- 4853 Timeshares
+
+- 4853 Credit posted as a purchase
+
+Subscription canceled |
+
+- 4841 Digital goods purchase of 25 USD or less
+
+- 4841 Cancelled recurring or digital goods transactions
+
+- 4841 Cardholder dispute of a recurring transaction
+
+- 4841 Issuer dispute of a recurring transaction
+
+Non-compliant | None
+
+Unrecognized |
+
+- 6321 Cardholder doesn’t recognise transaction
+
+- 4863 Cardholder doesn’t recognise – potential fraud
+
+### American Express
+
+|
+
+|
+
+Credit not processed |
+
+- A01 Charge amount exceeds authorisation amount
+
+- C02 Credit not processed
+
+- C04 Goods/services returned or refused
+
+- C05 Goods/services cancelled
+
+- C18 “No show” or CARDeposit cancelled
+
+- P03 Credit processed as charge
+
+- P05 Incorrect charge amount
+
+- 061 Credit processed as charge
+
+- 062 Charge processed as credit
+
+- 154 Goods/services cancelled or refused
+
+- 158 Goods returned (request credit)
+
+- 170 Canceled lodging reservation/CARDeposit not received
+
+- 175 Credit not processed
+
+- 680 Incorrect charge amount
+
+Duplicate |
+
+- C14 Paid by other means
+
+- P08 Duplicate charge
+
+- 173 Duplicate charge
+
+- 684 Paid by other means
+
+Fraudulent |
+
+- F10 Missing imprint
+
+- F24 Multiple ROCs
+
+- F29 Card not present
+
+- F30 EMV liability shift – counterfeit
+
+- F31 EMV Liability Shift - Lost/Stolen/Non-Received
+
+- FR2 Fraud Full Recourse Program
+
+- FR4 Immediate Chargeback Program
+
+- FR5 Immediate Chargeback Program
+
+- FR6 Partial Immediate Chargeback Program
+
+- 177 Unauthorised charge
+
+- 193 Fraudulent charge
+
+General |
+
+- A02 No valid authorisation
+
+- A08 Authorisation approval expired
+
+- M10 Vehicle rental – capital damages, theft or loss of use
+
+- R03 Insufficient reply
+
+- R13 No reply
+
+- M01 Chargeback authorisation
+
+- P01 Unassigned card number
+
+- P04 Charge processed as credit
+
+- P07 Late submission
+
+- P22 Non-matching card number
+
+- P23 Currency discrepancy
+
+- M04 Merchant accepted
+
+- M11 Reversal due to credit
+
+- M36 See notes
+
+- M38 Reversal
+
+- M39 Correct a previous transaction
+
+- M42 Reversal request too late
+
+- S01 Reversal request denied
+
+- S04 Reversal request under review, please wait
+
+- OP1 General
+
+- 147 Charge paid by insurance company
+
+- 169 Charge submitted in an invalid currency
+
+- 693 Questioning charge for damage/theft/loss
+
+- S02 Reviewed support; won’t be debiting account
+
+- S03 Support received
+
+Product not received |
+
+- C08 Goods/services not received or only partially received
+
+- 004 Product not received
+
+- 155 Goods not received (request credit)
+
+Product unacceptable |
+
+- C31 Goods/services not as described
+
+- C32 Goods/services damaged or defective
+
+- 024 Goods damaged/defective
+
+- 059 Goods damaged/defective (request repair)
+
+- 063 Product quality unacceptable
+
+Subscription canceled |
+
+- C28 Cancelled recurring billing
+
+- 021 Goods/services cancelled/expired
+
+Unrecognized |
+
+- 127 Unrecognised charge
+
+- 176 Unrecognised charge (card not present)
+
+- 691 Requesting support
+
+### Discover
+
+|
+
+|
+
+Credit not processed |
+
+- 8002 Credit not processed
+
+Duplicate |
+
+- 4534 Duplicate processing
+
+- 4865 Paid by other means
+
+Fraudulent |
+
+- 6041 Transaction documentation request for fraud analysis
+
+- 4866 Fraud chip card counterfeit transaction
+
+- 4867 Fraud chip card and personal identification number (PIN) transaction
+
+- 7010 Fraud card present transaction
+
+- 7030 Fraud card not present transaction
+
+General |
+
+- 6021 Transaction documentation request
+
+- 6005 Transaction documentation request due to cardholder dispute
+
+- 6040 Good faith investigation
+
+- 4542 Late presentation
+
+- 4550 Credit/debit posted incorrectly
+
+- 4553 Cardholder disputes quality of goods or services
+
+- 4586 Altered amount
+
+- 4752 Doesn’t recognise
+
+- 4753 Invalid cardholder number
+
+- 4757 Violation of operating regulations
+
+- 4762 Good faith investigation
+
+- 4863 Authorisation non-compliance
+
+- 6050 Disputes compliance
+
+Product not received |
+
+- 4755 Non-receipt of goods or services
+
+- 4864 Non-receipt of cash from automated teller machine (ATM)
+
+Product unacceptable | None
+
+Subscription canceled |
+
+- 4541 Recurring payment
+
+Unrecognized | None
+
+### Klarna
+
+|
+
+|
+
+Credit not processed |
+
+- Return
+
+Duplicate |
+
+- Already paid
+
+Fraudulent |
+
+- Unauthorised purchase
+
+General |
+
+- Incorrect invoice
+
+- Pandemic impact
+
+- High risk order
+
+Product not received |
+
+- Goods not received
+
+Product unacceptable |
+
+- Faulty goods
+
+### PayPal
+
+|
+
+|
+
+Credit not processed |
+
+- Credit not processed
+
+Duplicate |
+
+- Duplicate transaction
+
+- Payment by other means
+
+Fraudulent |
+
+- Unauthorised
+
+General |
+
+- Other
+
+- Problem with remittance
+
+Product not received |
+
+- Merchandise or service not received
+
+Product unacceptable |
+
+- Merchandise or service not as described
+
+Subscription canceled |
+
+- Cancelled recurring billing
+
+Unrecognized |
+
+- Incorrect amount
+
+### Cash App Pay
+
+|
+
+|
+
+Unrecognized |
+
+- FR10 Customer has no knowledge of the payment
+
+- FR11 Customer has no knowledge of the payment and liability has shifted to the business due to collusion, fraud monitoring programme thresholds or any other reason.
+
+Duplicate |
+
+- PE10 Payment was processed twice
+
+- PE12 Customer paid by other means
+
+General |
+
+- PE11 Payment amount differs from agreed amount
+
+Credit Not Processed |
+
+- CD10 Cancelled services
+
+- CD13 The purchase was cancelled or returned, but the refund hasn’t been processed.
+
+Product Unacceptable |
+
+- CD11 Goods or services differ from agreed payment
+
+Product Not Received |
+
+- CD12 Goods or services weren’t received
+
+### Instant Bank Payments
+
+Instant Bank Payments disputes don’t use the same categories as other payment methods. All use the dispute reason debit_not_authorized, with the underlying ACH return code as the network reason code.
+
+| |
+
+|
+
+R10 | Unauthorised | The customer claims they didn’t authorise the debit.
+
+R07 | Authorisation revoked | The customer revoked an authorisation they previously granted.
+
+R08 | Payment stopped | The customer instructed their bank to stop the specific debit.
+
+R11 | Not per terms | The debit wasn’t in accordance with the terms of the authorisation.
+
+R29 | Corporate not authorised | A corporate customer advises the debit wasn’t authorised.
+
+R05 | Unauthorised (corporate SEC code) | A consumer account was debited without authorisation using a corporate Standard Entry Class (SEC) code.
+
+R31 | Permissible return | The return entry is permitted for corporate accounts with Corporate Credit or Debit (CCD) and Corporate Trade Exchange (CTX) entries.
+
+For evidence to submit in response to each return code, see Disputed Instant Bank Payments.
+
+## Category defence guidelines
+
+Select the category that matches your dispute reason to see guidelines for responding.
+
+The customer claims they’re entitled to a full or partial refund that you haven’t provided. They might have returned the product, not fully used it or cancelled the transaction. The transaction might also have been only partially fulfilled.
+
+### How to prevent it
+
+- Clearly disclose your return or cancellation policy before purchase.
+
+- Promptly honour your written policies when a customer requests a refund they’re entitled to.
+
+### How to overturn it
+
+Provide evidence of one or more of the following:
+
+- You already issued the refund the customer is entitled to.
+
+- The customer isn’t entitled to a refund.
+
+- The customer withdrew the dispute.
+
+Choose the product type of the disputed transaction to see relevant evidence suggestions.
+
+- Physical product: Tangible goods purchased in a store or shipped to the recipient. Evidence often proves the customer has the item.
+
+- Digital product or service: Virtual goods or services that don’t have trackable shipping data. Evidence often proves the customer used, downloaded, or logged into the product or service.
+
+- Offline service: Advance purchases, such as event tickets and reservations, where evidence of a cancellation policy can be relevant.
+
+evidence you can submit for:
+
+Recommended evidence | Dashboard label or application programming interface (API) parameter
+
+Your refund policy as provided to the customer, such as:
+
+- Text copied from your policy page.
+
+- A screenshot of the policy on a receipt.
+
+- A Portable Document Format (PDF) document of the relevant section of your business’s terms and conditions.
+
+refund_policy
+
+An explanation of how and where you provided the applicable policy to the customer before purchase. | refund_policy_disclosure
+
+An explanation of why the customer isn’t entitled to a refund or, if you already issued a partial refund, an additional refund. | refund_refusal_explanation
+
+|
+
+Whether the customer tried to resolve the issue with you before filing the dispute. If they didn’t contact you, state that clearly.
+
+Include any communications before the dispute, along with later conversations that clarify the facts. For example:
+
+- A screenshot of a text conversation.
+
+- A PDF of an email exchange.
+
+- A PDF of your written account of a phone conversation, including contact dates.
+
+|
+
+customer_communication
+
+|
+
+Evidence that counters the dispute reason, such as a PDF or screenshot showing:
+
+- Whether you already issued the refund the customer is entitled to.
+
+- Whether the customer returned all or part of the merchandise, and whether the disputed amount exceeds the value of any unused portion.
+
+- Whether the cardholder withdrew the dispute.
+
+|
+
+uncategorized_text uncategorized_file
+
+## See also
+
+- Understand fraud
+
+- Respond to disputes
+
+- Dispute reason codes
+
+- Dispute withdrawals

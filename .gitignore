@@ -1,0 +1,17 @@
+# Secrets / API keys (never upload these to GitHub!)
+.env
+.env.local
+
+# Python virtual environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated evaluation outputs (optional: remove if you want to commit results)
+results/
+
+# Local Hugging Face / Streamlit files
+.streamlit/secrets.toml
+*.index
+*.pkl
