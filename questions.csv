@@ -1,1 +1,21 @@
 question,expected_source_file,expected_phrase,answerable
+How long does it typically take for a Stripe refund to appear as a credit on a customer's statement?,stripe_refunds.txt,5-10 business days,yes
+Within how many minutes can you cancel an eligible card refund in the Stripe Dashboard?,stripe_refunds.txt,30 minutes,yes
+How many days does a pending Stripe refund stay pending due to insufficient funds before failing?,stripe_refunds.txt,45 days,yes
+Are Stripe's processing fees from the original transaction returned when you issue a refund?,stripe_refunds.txt,aren’t returned,yes
+How long does it take to receive an ARN after initiating a Stripe refund?,stripe_refunds.txt,7 business days,yes
+How many times can you send your initial response to a dispute in Stripe?,stripe_disputes_responding.txt,only once,yes
+"If you contest a compliance dispute on Stripe, when does Stripe refund the network fee?",stripe_disputes_responding.txt,only if you win,yes
+What happens if you select Accept dispute in the Stripe Dashboard?,stripe_disputes_responding.txt,refunds the customer the disputed amount,yes
+What is the Visa dispute reason code for Merchandise or services not received?,stripe_disputes_categories.txt,13.1 Merchandise or services not received,yes
+What is the Visa dispute reason code for Duplicate processing?,stripe_disputes_categories.txt,12.6.1 Duplicate processing,yes
+Which Mastercard dispute reason code is for No cardholder authorisation?,stripe_disputes_categories.txt,4837 No cardholder authorisation,yes
+How many calendar days after the estimated delivery date does a buyer have to report an item not received on eBay?,ebay_buyer_protection.txt,30 calendar days,yes
+What order total requires signature confirmation on eBay to prove delivery?,ebay_buyer_protection.txt,$750 or more,yes
+Within how many business days must an eBay seller respond after a buyer reports an item not received?,ebay_buyer_protection.txt,3 business days,yes
+Within how many days of the transaction date must a business contact Paddle for a sales tax refund?,paddle_buyer_terms.txt,60 days,yes
+Within how many days can a buyer withdraw from a Paddle Agreement for any reason?,paddle_buyer_terms.txt,14 days,yes
+What is PayPal's exact fee for a seller losing a Buyer Protection dispute?,,,no
+Does Shopify Payments charge an extra fee for instant refund payouts to debit cards?,,,no
+What is the maximum refund window in days for cryptocurrency purchases made with Bitcoin on Stripe?,,,no
+Does Apple Pay charge a cross-border currency conversion fee on refunded hotel bookings?,,,no

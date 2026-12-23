@@ -104,7 +104,7 @@ These are public refund, dispute, and buyer protection pages fetched on **2026-1
 
 ## Running the evaluation
 
-`questions.csv` is included with headers only so you can write your own test set:
+`questions.csv` comes pre-filled with **20 test questions** (16 answerable across all 5 policy files + 4 unanswerable questions to test `"not found"` behavior). You can edit it or add your own rows using these columns:
 
 ```csv
 question,expected_source_file,expected_phrase,answerable
@@ -139,7 +139,7 @@ Outputs are saved in `results/`:
 
 ## Evaluation results
 
-> **Pending real run.** `questions.csv` currently has headers only (0 questions), so there are no evaluation numbers to report yet. After adding questions and running `evaluate.py`, copy the real numbers from `results/eval_summary.csv` into this table.
+> **Pending real run.** Run `evaluate.py` with your Groq API key and copy the real numbers from `results/eval_summary.csv` into this table.
 
 | Chunk setup | Hit@3 | Source Hit@3 | Correct "not found" rate | Avg latency (s) | Total tokens |
 |---|---:|---:|---:|---:|---:|
@@ -153,7 +153,7 @@ Outputs are saved in `results/`:
 - `app.py` — Streamlit web interface (ask questions, inspect passages, tweak chunk size/overlap/top-k/score cutoff)
 - `rag_pipeline.py` — Loads docs, chunks text, creates embeddings, searches FAISS, and calls Groq with strict citation rules
 - `evaluate.py` — Compares two chunk sizes on `questions.csv` and saves outputs for grading
-- `questions.csv` — Headers-only evaluation template
+- `questions.csv` — 20 evaluation questions (16 answerable, 4 unanswerable)
 - `docs/` — Saved public payment policy text files with source URLs
 - `.env.example` — Safe template showing required environment variables
 - `.gitignore` — Excludes `.env`, `.venv/`, caches, and `results/`
